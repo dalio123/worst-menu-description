@@ -4,7 +4,7 @@ Entry for the make.fun bounty: **u-anhtan7d123-the-worst-menu-description-in-one
 
 ## Menu Line
 
-> Rack of lamb, mint jelly spooned from the jar your grandma kept her teeth in
+> Filet mignon, dry-aged beside the walk-in shelf holding the chef's divorce papers
 
 ## Badges
 

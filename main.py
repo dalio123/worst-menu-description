@@ -4,9 +4,9 @@ Entry for make.fun "The Worst Menu Description in One Line" bounty.
 Outputs the menu line to /output/entry.txt
 """
 
-# The worst menu description: evocative, unsettling, and exactly 83 chars
+# The worst menu description: concrete dish + grim detail, 82 chars, instant reversal
 MENU_LINE = (
-    "Rack of lamb, mint jelly spooned from the jar your grandma kept her teeth in"
+    "Filet mignon, dry-aged beside the walk-in shelf holding the chef's divorce papers"
 )
 
 
